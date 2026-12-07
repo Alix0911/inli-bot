@@ -6,6 +6,12 @@
     "https://www.inli.fr/locations/offres/paris-departement_d:75?price_max=800"
   ],
   "seen": {
+    "441-20001-1004": {
+      "first_seen": "2026-12-07T16:26:56+00:00",
+      "last_seen": "2026-12-07T16:26:56+00:00",
+      "summary": "Le Perreux Sur Marne (94170) · 767 € cc · Studio · 29.1 m²",
+      "url": "https://www.inli.fr/location-appartement-le-perreux-sur-marne-94170/441-20001-1004"
+    },
     "441-20021-1002": {
       "first_seen": "2026-11-30T16:19:27+00:00",
       "last_seen": "2026-11-30T16:19:27+00:00",
@@ -35,6 +41,18 @@
       "last_seen": "2026-10-24T16:44:35+00:00",
       "summary": "Ivry Sur Seine (94200) · 772 € cc · Studio · 36.55 m²",
       "url": "https://www.inli.fr/location-appartement-ivry-sur-seine-94200/441-20059-1004"
+    },
+    "441-3068-3777": {
+      "first_seen": "2026-12-07T16:26:56+00:00",
+      "last_seen": "2026-12-07T16:26:56+00:00",
+      "summary": "Vitry Sur Seine (94400) · 779 € cc · Studio · 28 m²",
+      "url": "https://www.inli.fr/location-appartement-vitry-sur-seine-94400/441-3068-3777"
+    },
+    "441-3068-3809": {
+      "first_seen": "2026-12-07T16:26:56+00:00",
+      "last_seen": "2026-12-07T16:26:56+00:00",
+      "summary": "Vitry Sur Seine (94400) · 704 € cc · Studio · 28 m²",
+      "url": "https://www.inli.fr/location-appartement-vitry-sur-seine-94400/441-3068-3809"
     },
     "441-3071-4201": {
       "first_seen": "2026-11-17T13:55:48+00:00",
